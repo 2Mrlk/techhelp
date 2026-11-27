@@ -40,7 +40,7 @@ jobs:
         run: chmod +x android/gradlew
 
       - name: Compilar APK
-        run: cd android && ./gradlew assembleDebug --no-daemon
+        run: cd android && ./gradlew assembleDebug --no-daemon --max-workers=2 --init-script ../.github/workflows/maven-mirror.init.gradle
 
       - name: Publicar APK para Download
         uses: actions/upload-artifact@v4
