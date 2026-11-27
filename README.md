@@ -9,6 +9,10 @@ Técnicos de informática da escola registram rapidamente mensagens de erro das 
 2. **Chamados** — lista com filtro por status; editar status/resumo; excluir os seus
 3. **Fotografar Erro** — câmera nativa + laboratório, máquina e resumo
 
+| Login | Chamados | Fotografar Erro |
+|---|---|---|
+| ![Login](docs/login.jpeg) | ![Chamados](docs/chamados.jpeg) | ![Fotografar Erro](docs/fotografar-erro.jpeg) |
+
 ## CRUD — tabela `tickets_ti`
 | Operação | Onde |
 |---|---|
